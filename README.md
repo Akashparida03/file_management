@@ -1,11 +1,4 @@
 
----
-
----
-
-## Backend README (Markdown)
-
-```markdown
 # Document Management System (Backend)
 
 Backend server for the Document Management System.
